@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @JoseRMXavier, an agronomist
-- 👀 I’m interested in learn JS, HTML e CSS and Python
+- 👀 I’m interested in learn JS, HTML e CSS.
 - 🌱 I’m currently learning a basic of programming, such as algorithm and logic
 - 💞️ I’m looking to collaborate in the subjects that I am learning
 - 📫 How to reach me joserenato.xavier@outlook.com
